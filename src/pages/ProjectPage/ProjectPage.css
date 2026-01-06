@@ -1,0 +1,6 @@
+.container{
+    height: 80vh;
+    gap: 5px;
+    grid-template-columns: 1fr 1fr;
+}
+
